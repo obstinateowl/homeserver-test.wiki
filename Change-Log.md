@@ -21,3 +21,26 @@ April 10 09:00:
 * ran docker compose
 * frigate successfully running:
 ![image](https://github.com/user-attachments/assets/38f3c6e1-3629-4c4f-b029-5c667a679fc4)
+
+
+for ref: 
+mqtt:
+  host: mqtt://localhost
+rtmp:
+  enabled: true
+  stream_labels: true
+  movie_url: http://localhost:8080/
+cameras:
+  - name: Driveway
+    ffmpeg:
+      inputs:
+        - rtsp:/ha_aethernet:HappyHome37@192.168.68.85:554/1
+      width: 640
+      height: 480
+      fps: 10
+    detect:
+      objects:
+        person:
+        car:
+      mask:
+        - /etc/frigate/mask.png
