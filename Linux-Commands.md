@@ -7,3 +7,4 @@ sudo _run command as root_
 sudo nano filename _edit/create file_
 
 rm filename _remove file_
+rmdir foldername _remove folder_
