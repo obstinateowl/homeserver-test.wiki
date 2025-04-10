@@ -16,3 +16,5 @@ April 10 09:00:
 * may be issue with the Snap version, proceeding with installing docker via approach in: https://docs.docker.com/compose/gettingstarted/
 * permission error fixed. now getting error from frigate image ref
 * updating compose file as per example at: https://docs.frigate.video/frigate/installation/
+* removed incorrect frigate port permissions
+* ufw allowed ports 8971, 8554, 8555
