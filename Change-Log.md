@@ -13,4 +13,6 @@ April 10 09:00:
 * tried changing ownership of docker socket with "sudo chown $USER /var/run/docker.sock"
 * no change
 * tried adding execute permissions to file - no change reverted
-*
+* may be issue with the Snap version, proceeding with installing docker via approach in: https://docs.docker.com/compose/gettingstarted/
+* permission error fixed. now getting error from frigate image ref
+* updating compose file as per example at: https://docs.frigate.video/frigate/installation/
