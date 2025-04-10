@@ -11,3 +11,6 @@ April 10 09:00:
 * Added UFW rule for Frigate ports (5000/1935)
 * Still getting permissions error
 * tried changing ownership of docker socket with "sudo chown $USER /var/run/docker.sock"
+* no change
+* tried adding execute permissions to file - no change reverted
+*
