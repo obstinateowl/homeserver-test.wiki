@@ -1,0 +1,11 @@
+April 9 Enabled UFW
+April 9 19:00:
+* Added UFW rule for OpenSSH
+* Added UFW rule for MQTT Ports (1883/8883)
+* Created directory for Frigate Container (/etc/frigate)
+* Created compose & config yaml files for Frigate
+* Ran into permissions error trying to run sudo docker compose up
+
+April 10 09:00:
+* Need to add user to docker group as per: https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
+*> 
