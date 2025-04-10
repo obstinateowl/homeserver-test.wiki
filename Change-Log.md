@@ -7,5 +7,7 @@ April 9 19:00:
 * Ran into permissions error trying to run sudo docker compose up
 
 April 10 09:00:
-* Need to add user to docker group as per: https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
+* Added user to docker group as per: https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
 * Added UFW rule for Frigate ports (5000/1935)
+* Still getting permissions error
+* tried changing ownership of docker socket with "sudo chown $USER /var/run/docker.sock"
