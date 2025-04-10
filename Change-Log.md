@@ -24,25 +24,7 @@ April 10 09:00:
 
 ![image](https://github.com/user-attachments/assets/59b3fbca-468b-48d9-8b4b-240e1cda2c5b)
 
-
-for ref: 
-mqtt:
-  host: mqtt://localhost
-rtmp:
-  enabled: true
-  stream_labels: true
-  movie_url: http://localhost:8080/
-cameras:
-  - name: Driveway
-    ffmpeg:
-      inputs:
-        - rtsp:/ha_aethernet:HappyHome37@192.168.68.85:554/1
-      width: 640
-      height: 480
-      fps: 10
-    detect:
-      objects:
-        person:
-        car:
-      mask:
-        - /etc/frigate/mask.png
+* updated config as per example in thread: https://community.home-assistant.io/t/tapo-cameras-with-frigate/618520
+* successfully able to view camera on frigate UI at :8971
+* test installation of MQTT as per: https://www.howtoforge.com/how-to-install-mosquitto-in-ubuntu-22-04/
+*
