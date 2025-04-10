@@ -25,6 +25,7 @@ April 10 09:00:
 ![image](https://github.com/user-attachments/assets/59b3fbca-468b-48d9-8b4b-240e1cda2c5b)
 
 * updated config as per example in thread: https://community.home-assistant.io/t/tapo-cameras-with-frigate/618520
-* successfully able to view camera on frigate UI at :8971
+* successfully able to view camera on frigate UI at :8971 (audio doesn't appear to be working)
 * test installation of MQTT as per: https://www.howtoforge.com/how-to-install-mosquitto-in-ubuntu-22-04/
-*
+* server started successfully after reboot
+* created user for mqtt "ha" pw: "HappyHome37"
