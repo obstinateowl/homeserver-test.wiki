@@ -8,4 +8,4 @@ April 9 19:00:
 
 April 10 09:00:
 * Need to add user to docker group as per: https://stackoverflow.com/questions/48957195/how-to-fix-docker-got-permission-denied-issue
-*> 
+*> Added UFW rule for Frigate ports (5000/1935)
