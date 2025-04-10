@@ -19,8 +19,10 @@ April 10 09:00:
 * removed incorrect frigate port permissions
 * ufw allowed ports 8971, 8554, 8555
 * ran docker compose
-* frigate successfully running:
-![image](https://github.com/user-attachments/assets/38f3c6e1-3629-4c4f-b029-5c667a679fc4)
+* frigate successfully running
+* recomposed frigate after adding proper folder locations for config & media
+
+![image](https://github.com/user-attachments/assets/59b3fbca-468b-48d9-8b4b-240e1cda2c5b)
 
 
 for ref: 
